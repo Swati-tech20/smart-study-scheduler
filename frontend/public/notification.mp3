@@ -1,0 +1,8 @@
+const playNotificationSound = () => {
+  try {
+    const audio = new Audio('/notification.mp3') // file in /public
+    audio.play().catch(() => {})
+  } catch {
+    // ignore
+  }
+}
